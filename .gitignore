@@ -8,10 +8,8 @@ node_modules/
 
 # Build output
 dist/
-coverage/
 
 # Local tooling
-.DS_Store
 .vscode/*
 !.vscode/extensions.json
 
@@ -19,3 +17,11 @@ coverage/
 *.db
 *.db-journal
 .tsupgrader/
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+*.tmp
+coverage/
+.DS_Store
+Thumbs.db

@@ -1,9 +1,6 @@
-# Zielona Trasa
+# Zielona Trasa — projekt BAW (Bezpieczeństwo aplikacji webowych)
 
-## Wdrożenie online — Live Demo
-
-- **Frontend:** https://ev-charging-app-gold-one.vercel.app/
-- **Backend API:** https://zielona-trasa-api.onrender.com
+Projekt bazowy do akademickiego projektu z bezpieczeństwa aplikacji webowych.
 
 ## Opis aplikacji
 
@@ -39,6 +36,12 @@ Repozytorium jest monorepo z dwoma niezależnymi projektami i własnymi zależno
 - Przeniesienie najlepszego terminu i czasu ładowania do formularza jednym kliknięciem.
 - Siedmiodniowa oś czasu zajętości ładowarek.
 - Jawne oznaczanie niepełnych danych prognozy wraz z liczbą dostępnych i oczekiwanych interwałów.
+
+## Stan wyjściowy i plan rozbudowy (BAW)
+
+**Działa obecnie:** miks energetyczny i wyznaczanie najlepszego czasu ładowania, rezerwacje ładowarek z kontrolą kolizji, zakładkowy interfejs oraz testy i buildy opisane poniżej.
+
+**Planowana warstwa bezpieczeństwa:** uwierzytelnianie JWT, autoryzacja RBAC, audit log, analiza OWASP Top 10:2025 oraz analiza zależności. Te elementy są planem rozbudowy, a nie funkcjami obecnej wersji.
 
 ## Wymagania
 
